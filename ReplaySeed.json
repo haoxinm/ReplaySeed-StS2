@@ -1,0 +1,11 @@
+{
+  "id": "ReplaySeed",
+  "name": "Replay Seed",
+  "author": "hma",
+  "description": "Adds a Replay button to Run History to restart with the same seed, character, and ascension",
+  "version": "v0.1.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": false
+}

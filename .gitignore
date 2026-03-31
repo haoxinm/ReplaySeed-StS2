@@ -1,0 +1,8 @@
+# Build output
+.godot/
+*.dll
+*.pdb
+*.deps.json
+
+# NuGet
+packages/
